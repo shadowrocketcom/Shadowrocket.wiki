@@ -8,3 +8,7 @@
 ## http://shadowingy.ml  可用
 
 ## http://www.shadowingy.ml  可用
+
+## https://www.shadowingypro.xyz 可用
+
+##  https://shadowingypro.xyz 可用
